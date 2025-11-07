@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Yene Suk custom theme – Tailwind CSS v4 format */
+@theme {
+  /* ===== Colors ===== */
+  --color-primary-light: #4a90e2;
+  --color-primary: #357abd;
+  --color-primary-dark: #2a6295;
+
+  --color-secondary: #f5a623;
+
+  --color-neutral-100: #f8f9fa;
+  --color-neutral-200: #e9ecef;
+  --color-neutral-400: #ced4da;
+  --color-neutral-600: #6c757d;
+  --color-neutral-800: #343a40;
+
+  /* ===== Fonts ===== */
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Poppins", system-ui, sans-serif;
+
+  /* ===== Transitions ===== */
+  --transition-height: height;
+  --transition-spacing: margin, padding;
+}
